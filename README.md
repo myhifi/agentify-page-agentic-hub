@@ -6,8 +6,9 @@ This project demonstrates how agents can run entirely in the browser, discover c
 
 ## 🚀 Live Demo & Specification Compliance
 * **Live Application:** [https://agentify-page-agentic-hub.vercel.app/](https://agentify-page-agentic-hub.vercel.app/)
-* **Public Manifest:** `/.well-known/agent-manifest.json`
-* **Browser Runtime:** `/runtime.js` (Self-contained ES module)
+* **Demo Video:** [Watch Walkthrough on YouTube](https://www.youtube.com/watch?v=UPmoLKFPR2E)
+* **Public Manifest:** [`/.well-known/agent-manifest.json`](https://agentify-page-agentic-hub.vercel.app/.well-known/agent-manifest.json) (also at [`/agent-manifest.json`](https://agentify-page-agentic-hub.vercel.app/agent-manifest.json))
+* **Browser Runtime:** [`/runtime.js`](https://agentify-page-agentic-hub.vercel.app/runtime.js) (Self-contained ES module)
 * **Interface:** React-based UI (Next.js App Router)
 * **BYOK:** 100% Client-side Bring-Your-Own-Key for Gemini, Groq, and Otari. No API keys are stored on any server.
 
